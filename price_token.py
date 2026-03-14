@@ -5,8 +5,8 @@ from aiogram.filters import Command
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 
 # Replace these values with your own
-TOKEN = 'TOKEN'  # токен бота из @botfather
-CHANNEL_ID = '@sdfsdfsdfawde'  # канал куда будет бот постить курс. Вроде как работает как и id, но лучше указывать @
+TOKEN = '8750589385:AAFPUaNGh1mDBojDSLIBhZrmDzcGoFI1N1g'  # токен бота из @botfather
+CHANNEL_ID = '@toncoincurs'  # канал куда будет бот постить курс. Вроде как работает как и id, но лучше указывать @
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 stop_event = asyncio.Event()
